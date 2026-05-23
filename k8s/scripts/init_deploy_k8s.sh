@@ -57,9 +57,12 @@ done
 
 wait
 
-# 8. 서비스 배포
+# 8. 서비스 및 HPA 배포
 echo "서비스 배포 중..."
 kubectl apply -f k8s/service/depl/
+
+echo "HPA 정책 배포 중..."
+kubectl apply -f k8s/service/hpa/
 
 # 9. Ingress 적용
 echo "Ingress 리소스 배포 중..."
