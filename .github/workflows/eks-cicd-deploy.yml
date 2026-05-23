@@ -1,7 +1,7 @@
 name: eks-cicd-deploy
 
 on:
-  workflow_call:
+  workflow_call: # 다른 워크플로우 파일이 uses로 호출해야 동작하는 워크플로우 선언
     inputs:
       service_name:
         required: true
